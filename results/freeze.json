@@ -1,0 +1,16 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-02T09:27:55+0530",
+ "files": {
+  "PROTOCOL.md": "a5e7fee35de8038d145f7352c3ef373b42339265f75bb1a2d203cdfff5be4f67",
+  "environment/pyproject.toml": "6e8435581ecaf7415e2446b6b671176748b1bf777d707da33319b8c39d9032f9",
+  "environment/uv.lock": "786fa7f161cfcc16ee70df87ff851f7f48532e25c1ff8b15d723abf37bac7dbf",
+  "scripts/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scripts/run_protocol.py": "eae289e667bdecd2987f5a99e3b4ebc263910a9af32cf19b46fdae80be48fd53",
+  "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/idg_lib.py": "3b402f81c4d7c40d21173c5f39589f7bf316d9caf8e18ef4926be14d86109b66",
+  "src/third_party/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/third_party/saliencyMethods.py": "e929deba21c088e3f48630dc659ef9d34d5c658ded1125b6d82b57f31a2f2a14",
+  "tests/test_idg_lib.py": "8ea245fd5012db027b47fd207349085892da5a9dd106ac5fb7cf212de81bac94"
+ }
+}

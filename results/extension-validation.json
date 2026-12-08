@@ -1,0 +1,256 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/run-2/per_image.jsonl": "040921b65dbb63fd30b2e6f24eccf05f5e840858063cd254eb8dcf6fd5179e0e",
+  "results/run-2/progress.jsonl": "0857b29b9baa908d65c71c8a7ef78edd184fcb82f361a8811583cf1f3c2fc87b",
+  "results/run-2/summary.json": "cc837277da8773bf86da18e87b59e531814f4f199c195e8ad2372a9a3489decf",
+  "results/baseline/per_image.jsonl": "bd6dd48b48310e4f6b4fa637a8f25016657765442279b4858bc72578cd4dfc7f",
+  "results/run-1/per_image.jsonl": "9707dd6877d145b2da514c090d19273a203c3f4413e7abab2b9fd527a9095e72",
+  "results/freeze.json": "57eb5d19f83a0482abd697232023fbc12e1490e31f492078589e514e0e7e9070",
+  "results/receipts/run-2.json.gz": "b468f5f11e863378d9fb685ad6cc026aef481bd57571474f835957663ee1078b"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "row count is 70",
+   "ok": true,
+   "detail": "70 rows"
+  },
+  {
+   "name": "file names unique",
+   "ok": true,
+   "detail": "70 unique of 70"
+  },
+  {
+   "name": "labels match ImageNet index of the wnid",
+   "ok": true,
+   "detail": "70 of 70"
+  },
+  {
+   "name": "each of 10 classes has ranks 1 to 7",
+   "ok": true,
+   "detail": "{\"n01440764\": 7, \"n02102040\": 7, \"n02979186\": 7, \"n03000684\": 7, \"n03028079\": 7, \"n03394916\": 7, \"n03417042\": 7, \"n03425413\": 7, \"n03445777\": 7, \"n03888257\": 7}"
+  },
+  {
+   "name": "no development slice image in the cohort",
+   "ok": true,
+   "detail": "0 overlapping of 10 development images"
+  },
+  {
+   "name": "every image exists in the Imagenette val split",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rows in class then sorted file-name order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "progress.jsonl lists the same files in the same order",
+   "ok": true,
+   "detail": "70 progress rows"
+  },
+  {
+   "name": "progress timestamps increase",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every deletion AUC finite and in [0, 1]",
+   "ok": true,
+   "detail": "280 values"
+  },
+  {
+   "name": "early-rise share finite",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "count n matches summary",
+   "ok": true,
+   "detail": "recomputed 70, reported 70"
+  },
+  {
+   "name": "count idg_lower_zero matches summary",
+   "ok": true,
+   "detail": "recomputed 58, reported 58"
+  },
+  {
+   "name": "count idg_lower_blur matches summary",
+   "ok": true,
+   "detail": "recomputed 48, reported 48"
+  },
+  {
+   "name": "count discordant_zero_vs_blur matches summary",
+   "ok": true,
+   "detail": "recomputed 22, reported 22"
+  },
+  {
+   "name": "primary_mean_delta matches summary",
+   "ok": true,
+   "detail": "recomputed 0.060194805834, reported 0.06019480583424692"
+  },
+  {
+   "name": "mean_D_zero matches summary",
+   "ok": true,
+   "detail": "recomputed 0.104502620107, reported 0.10450262010689995"
+  },
+  {
+   "name": "mean_D_blur matches summary",
+   "ok": true,
+   "detail": "recomputed 0.044307814273, reported 0.04430781427265305"
+  },
+  {
+   "name": "mechanism_share_rise_ge_0.8 matches summary",
+   "ok": true,
+   "detail": "recomputed 1.000000000000, reported 1.0"
+  },
+  {
+   "name": "mean AUC zero_IG matches summary",
+   "ok": true,
+   "detail": "0.218912004367"
+  },
+  {
+   "name": "mean AUC zero_IDG matches summary",
+   "ok": true,
+   "detail": "0.114409384260"
+  },
+  {
+   "name": "mean AUC blur_IG matches summary",
+   "ok": true,
+   "detail": "0.470703315464"
+  },
+  {
+   "name": "mean AUC blur_IDG matches summary",
+   "ok": true,
+   "detail": "0.426395501191"
+  },
+  {
+   "name": "primary_ci95 matches summary within 0.005",
+   "ok": true,
+   "detail": "recomputed [0.022618373555649107, 0.10043398854153426], max diff 0.00000"
+  },
+  {
+   "name": "ci95_D_zero matches summary within 0.005",
+   "ok": true,
+   "detail": "recomputed [0.0745471932178491, 0.13633166163700658], max diff 0.00000"
+  },
+  {
+   "name": "ci95_D_blur matches summary within 0.005",
+   "ok": true,
+   "detail": "recomputed [0.01559635992611636, 0.07336918420036573], max diff 0.00000"
+  },
+  {
+   "name": "verdict matches",
+   "ok": true,
+   "detail": "recomputed H1, reported H1: advantage shrinks under blur"
+  },
+  {
+   "name": "receipt runner sha256 equals sealed runner sha256",
+   "ok": true,
+   "detail": "receipt eae289e667bdecd2987f5a99e3b4ebc263910a9af32cf19b46fdae80be48fd53"
+  },
+  {
+   "name": "receipt exit code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sealed files unchanged since the seal",
+   "ok": true,
+   "detail": "10 of 10 match"
+  },
+  {
+   "name": "run-1 partial rows match run-2 within 1e-4",
+   "ok": true,
+   "detail": "8 rows, max diff 0.00e+00"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap rows 4 and 41",
+   "rejected": true,
+   "failed_checks": [
+    "rows in class then sorted file-name order",
+    "progress.jsonl lists the same files in the same order"
+   ]
+  },
+  {
+   "name": "score change: del_zero_IDG of row 11 plus 0.05",
+   "rejected": true,
+   "failed_checks": [
+    "primary_mean_delta matches summary",
+    "mean_D_zero matches summary",
+    "mean AUC zero_IDG matches summary"
+   ]
+  },
+  {
+   "name": "score swap: IG and IDG blur AUCs of row 21",
+   "rejected": true,
+   "failed_checks": [
+    "count idg_lower_blur matches summary",
+    "count discordant_zero_vs_blur matches summary",
+    "primary_mean_delta matches summary",
+    "mean_D_blur matches summary"
+   ]
+  },
+  {
+   "name": "membership change: replace row 6 with a development image",
+   "rejected": true,
+   "failed_checks": [
+    "each of 10 classes has ranks 1 to 7",
+    "no development slice image in the cohort",
+    "rows in class then sorted file-name order",
+    "progress.jsonl lists the same files in the same order"
+   ]
+  },
+  {
+   "name": "membership change: drop row 31",
+   "rejected": true,
+   "failed_checks": [
+    "row count is 70",
+    "each of 10 classes has ranks 1 to 7",
+    "progress.jsonl lists the same files in the same order",
+    "count n matches summary"
+   ]
+  },
+  {
+   "name": "label flip: row 51 label set to another class",
+   "rejected": true,
+   "failed_checks": [
+    "labels match ImageNet index of the wnid"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.06019480583424692,
+  "n": 70,
+  "primary_mean_delta": 0.06019480583424692,
+  "primary_ci95": [
+   0.022618373555649107,
+   0.10043398854153426
+  ],
+  "verdict": "H1",
+  "mean_D_zero": 0.10450262010689995,
+  "ci95_D_zero": [
+   0.0745471932178491,
+   0.13633166163700658
+  ],
+  "mean_D_blur": 0.04430781427265305,
+  "ci95_D_blur": [
+   0.01559635992611636,
+   0.07336918420036573
+  ],
+  "idg_lower_zero": 58,
+  "idg_lower_blur": 48,
+  "discordant_zero_vs_blur": 22,
+  "mechanism_share_rise_ge_0.8": 1.0,
+  "means": {
+   "zero_IG": 0.21891200436698074,
+   "zero_IDG": 0.11440938426008078,
+   "blur_IG": 0.47070331546412997,
+   "blur_IDG": 0.4263955011914769
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "slug": "idg-deletion-substrate-study",
+ "institution": "University of Florida",
+ "area": "explainable AI: integrated gradients against integrated decision gradients under the deletion substrate",
+ "accent": "#0d68a5",
+ "type_pairing": "Big Caslon headings / Seravek text and controls / SF Mono figures and image ids (system stacks)",
+ "archetype": "exposure-strip split: question, the paper's result and our substrate finding with the IG control beside one saved image's two-by-two deletion strip, then the paper half beside our half under setting-named headings, then an image bench with class filter, image list, evidence strip, compare picker and export around one slope chart of D from zero fill to blur per image, then closed disclosures",
+ "signature": "cyanotype exposure strip: four tiles per image (fill by method), each tile's blue depth set by its deletion AUC"
+}

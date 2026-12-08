@@ -1,0 +1,16 @@
+{
+ "ran": true,
+ "command": "./environment/.venv/bin/python ./scripts/run_protocol.py results/run-2",
+ "started": "2026-12-05T15:24:22+0530",
+ "finished": "2026-12-05T20:34:11+0530",
+ "exit_code": 0,
+ "timed_out": false,
+ "outputs": [
+  "results/run-2/per_image.jsonl",
+  "results/run-2/progress.jsonl",
+  "results/run-2/summary.json",
+  "results/receipts/run-2.json.gz"
+ ],
+ "receipts": 1
+}
+exit 0

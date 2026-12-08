@@ -1,0 +1,29 @@
+{
+ "n": 70,
+ "primary_mean_delta": 0.06019480583424692,
+ "primary_ci95": [
+  0.022618373555649107,
+  0.10043398854153426
+ ],
+ "verdict": "H1: advantage shrinks under blur",
+ "mean_D_zero": 0.10450262010689995,
+ "ci95_D_zero": [
+  0.0745471932178491,
+  0.13633166163700658
+ ],
+ "mean_D_blur": 0.04430781427265305,
+ "ci95_D_blur": [
+  0.01559635992611636,
+  0.07336918420036573
+ ],
+ "idg_lower_zero": 58,
+ "idg_lower_blur": 48,
+ "discordant_zero_vs_blur": 22,
+ "mechanism_share_rise_ge_0.8": 1.0,
+ "means": {
+  "zero_IG": 0.21891200436698074,
+  "zero_IDG": 0.11440938426008078,
+  "blur_IG": 0.47070331546412997,
+  "blur_IDG": 0.4263955011914769
+ }
+}

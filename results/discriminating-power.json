@@ -1,0 +1,11 @@
+{
+ "source": "results/baseline/summary.json (development slice, 10 images)",
+ "sd_diff_dev": 0.0999523190857864,
+ "mean_diff_dev": 0.03435763863584031,
+ "halfwidth95_at_n10": 0.06194995132534414,
+ "n_for_80pct_power_on_ordering_alpha0.05_two_sided": 67,
+ "n_for_halfwidth_0.025_assuming_sd_delta_le_sd_diff": 62,
+ "chosen_n": 70,
+ "halfwidth95_at_chosen_n": 0.023414880705630976,
+ "decision": "10 images cannot resolve the ordering (95% interval crosses 0); cohort raised to 7 images per class, 70 total, before the seal"
+}

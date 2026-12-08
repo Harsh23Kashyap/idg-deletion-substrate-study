@@ -1,0 +1,49 @@
+{
+ "label": "clean rerun",
+ "scope": "partial: 2 of 70 cohort images, the method (IDG) and the control (IG) under both substrates plus the mechanism measure",
+ "images": [
+  {
+   "run2_index": 8,
+   "wnid": "n02102040",
+   "file": "ILSVRC2012_val_00008162.JPEG"
+  },
+  {
+   "run2_index": 69,
+   "wnid": "n03888257",
+   "file": "ILSVRC2012_val_00025121.JPEG"
+  }
+ ],
+ "environment": "same locked environment/.venv (uv.lock, no new build); python -B, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1, fresh empty TORCH_HOME and XDG_CACHE_HOME",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- <pkg>/environment/.venv/bin/python -B <pkg>/rerun/rerun_subset.py results/rerun-1 8 69",
+  "python3 rerun/compare_rerun.py results/rerun-1 results/rerun.json"
+ ],
+ "compared": [
+  "per_image[8].del_zero_IG",
+  "per_image[8].del_blur_IG",
+  "per_image[8].del_zero_IDG",
+  "per_image[8].del_blur_IDG",
+  "per_image[8].early_rise_0.2",
+  "per_image[69].del_zero_IG",
+  "per_image[69].del_blur_IG",
+  "per_image[69].del_zero_IDG",
+  "per_image[69].del_blur_IDG",
+  "per_image[69].early_rise_0.2"
+ ],
+ "excluded_fields": [
+  "progress timestamps",
+  "run time",
+  "summary bootstrap intervals and verdict (not recomputable from a 2-image subset)"
+ ],
+ "tolerances": {
+  "del_zero_IG": 0.0001,
+  "del_blur_IG": 0.0001,
+  "del_zero_IDG": 0.0001,
+  "del_blur_IDG": 0.0001,
+  "early_rise_0.2": 0.0001
+ },
+ "max_abs_diff": 0.0,
+ "matched": true,
+ "differences": [],
+ "not_rerun": "68 of 70 cohort images and the summary-level verdict; full rerun command is in CONTINUATION.md"
+}

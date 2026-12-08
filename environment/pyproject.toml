@@ -1,0 +1,17 @@
+[project]
+name = "idg-deletion-check"
+version = "0.1.0"
+requires-python = "==3.12.*"
+dependencies = [
+    "torch==2.15.0",
+    "torchvision==0.29.2",
+    "captum==0.9.0",
+    "numpy==2.2.6",
+    "scipy==1.15.3",
+    "pillow==13.0.0",
+    "safetensors==0.8.0",
+    "pytest==9.2.0",
+]
+
+[tool.uv]
+package = false

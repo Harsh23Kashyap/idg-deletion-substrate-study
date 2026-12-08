@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["idg-substrate-bench"],
+  "steps": [
+    {"name": "saved example opens on the bench", "actions": [{"click": "#open-saved"}], "expect": [{"text": ["#evidence-title", "chain saw"]}, {"count": ["#cases button[aria-pressed=true]", 1]}]},
+    {"name": "filter to golf ball", "actions": [{"select": ["#class-filter", "n03445777"]}], "expect": [{"count": ["#cases button", 7]}]},
+    {"name": "select a golf ball image", "actions": [{"click": "#cases li:first-child button"}], "expect": [{"text": ["#evidence-title", "golf ball"]}]},
+    {"name": "compare with another image", "actions": [{"select": ["#compare", "ILSVRC2012_val_00025890.JPEG"]}], "expect": [{"text": ["#evidence", "Compared with chain saw"]}, {"visible": "#chart line.compare"}]},
+    {"name": "open scope and limits", "actions": [{"click": "details summary"}], "expect": [{"visible": "details[open] p"}]}
+  ],
+  "colorSchemes": ["dark"],
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}
